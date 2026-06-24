@@ -1,9 +1,8 @@
 # Git & GitHub Assignment
 This is my first Git and GitHub assignment.
 ## About Me
-My name is Your Name.
-I am learning how to track code using Git and push code to Gi
-tHub.
+My name is Vansh Dadeech.
+I am learning how to track code using Git and push code to GitHub.
 ## Commands I Practiced
 - git init
 - git status
